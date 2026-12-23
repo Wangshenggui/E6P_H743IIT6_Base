@@ -116,9 +116,9 @@ int main(void)
     // HAL_Delay(500);
     while(1)
     {
-      OUT1(DIGOUT_OFF);
+      OUT1(DIGOUT_STATE_OFF);
       HAL_Delay(100);
-      OUT1(DIGOUT_ON);
+      OUT1(DIGOUT_STATE_ON);
       HAL_Delay(100);
     }
   }

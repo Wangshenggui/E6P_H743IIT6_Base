@@ -1,5 +1,6 @@
 #include "DigOut24v.h"
 #include "module_auto_init.h"
+#include "gpio.h"
 
 /* 28路24V输出初始化 */
 void DigOutInit(void);
