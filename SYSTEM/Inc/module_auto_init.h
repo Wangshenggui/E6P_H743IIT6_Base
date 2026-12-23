@@ -44,6 +44,6 @@ typedef enum
 #define INIT_APP(fn)        INIT_EXPORT(fn, INIT_LEVEL_APP)
 
 /* 自动初始化调用 */
-void auto_initcalls(void);
+void module_auto_init_all(void);
 
 #endif

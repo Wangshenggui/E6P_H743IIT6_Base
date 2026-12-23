@@ -114,7 +114,13 @@ int main(void)
     /* USER CODE BEGIN 3 */
     // HAL_GPIO_TogglePin(OUT24_1_GPIO_Port, OUT24_1_Pin);
     // HAL_Delay(500);
-
+    while(1)
+    {
+      OUT1(DIGOUT_OFF);
+      HAL_Delay(100);
+      OUT1(DIGOUT_ON);
+      HAL_Delay(100);
+    }
   }
   /* USER CODE END 3 */
 }
